@@ -15,6 +15,7 @@ Disponibilidad tiempo Miercoles a viernes 6 en adelante, sabado todo el dia, dom
 
 
 
+
 **Líder de la administración de la configuración:** Servio Pantoja
 
 Ingeniero de sistemas, Pastuso, especialista en tecnologías JAVA con 3 años de experiencia en la integración de tecnologías y despliegue de aplicaciones, trabajé como analista, modelador y programador, actualmente me desempeño en una empresa de desarrollo como analista programador.
@@ -24,6 +25,7 @@ Velar porque el grupo tenga las herramientas y los métodos adecuados para reali
 Velar porque ningún cambio no autorizado es realizado sobre productos “congelados”
 Liderar que los riesgos y los problemas sean registrados en la página del grupo y que se les haga seguimiento.
 Disponibilidad: Lunes y Martes de 10pm a 1am y miércoles a viernes 7pm a 1am, sabado de 2pm a 1am y domingo de 3pm a 1am.
+
 
 
 
@@ -54,6 +56,7 @@ Sabados despues de 3 pm y Domingos no tengo disponibilidad.
 
 
 
+
 **Líder del desarrollo de Activos:** Laura Ariza
 
 Soy ingeniera de Sistemas, he trabajado en varios proyectos como desarrolladora frontend. Me apasiona conocer y trabajar con nuevas tecnologìas. Los lenguajes con los que 
@@ -64,6 +67,7 @@ Utilizar las habilidades y capacidades de los integrantes del grupo en la partic
 
 Clases: Martes y Viernes 
 Disponibilidad: Todos los dìas menos martes y viernes despuès de las 7pm. Sábados y Domingos casi todo el dìa.
+
 
 
 
