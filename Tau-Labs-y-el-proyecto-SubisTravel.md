@@ -7,6 +7,14 @@
 
 **Integrantes:**
 
+**Líder del proyecto:** Carlos Zubieta
+
+Ingeniero En mecatronica, Programador Senior de videojuegos en 2D y 3D en Unity 3D, Programador senior en Android nativo. Experiencia en desarrollo de servicios web y manejo de bases relacionales. Experiencia en desarrollo de aplicaciones con sistemas embebidos de software abierto.
+
+Disponibilidad tiempo Miercoles a viernes 6 en adelante, sabado todo el dia, domingo 7 noche en adelante
+
+
+
 **Líder de la administración de la configuración:** Servio Pantoja
 
 Ingeniero de sistemas, Pastuso, especialista en tecnologías JAVA con 3 años de experiencia en la integración de tecnologías y despliegue de aplicaciones, trabajé como analista, modelador y programador, actualmente me desempeño en una empresa de desarrollo como analista programador.
@@ -16,6 +24,7 @@ Velar porque el grupo tenga las herramientas y los métodos adecuados para reali
 Velar porque ningún cambio no autorizado es realizado sobre productos “congelados”
 Liderar que los riesgos y los problemas sean registrados en la página del grupo y que se les haga seguimiento.
 Disponibilidad: Lunes y Martes de 10pm a 1am y miércoles a viernes 7pm a 1am, sabado de 2pm a 1am y domingo de 3pm a 1am.
+
 
 
 **Lìder de la Arquitectura:** Oscar Malagón
@@ -44,6 +53,7 @@ Disponibles: generalmente de 8 pm a 6 am de lunes a viernes
 Sabados despues de 3 pm y Domingos no tengo disponibilidad.
 
 
+
 **Líder del desarrollo de Activos:** Laura Ariza
 
 Soy ingeniera de Sistemas, he trabajado en varios proyectos como desarrolladora frontend. Me apasiona conocer y trabajar con nuevas tecnologìas. Los lenguajes con los que 
@@ -57,7 +67,7 @@ Disponibilidad: Todos los dìas menos martes y viernes despuès de las 7pm. Sáb
 
 
 
-Líder del desarrollo de Productos: Jorge Rubiano
+**Líder del desarrollo de Productos:** Jorge Rubiano
 
 
 Ingeniero de sistemas de la Universidad de Cundinamarca, desarrollador PHP/Node a nivel de Backend, manejo a nivel de FrontEnd CSS/HTML/Javascript.
@@ -68,16 +78,3 @@ Disponibilidad de tiempo: Lunes, Miércoles, Jueves después de las 05:00:PM
 
 Sábados después de las 12:00:PM
 Domingos: 01:00:PM
-
-
-
-
-**Líder del proyecto:** Carlos Zubieta
-
-Ingeniero En mecatronica, Programador Senior de videojuegos en 2D y 3D en Unity 3D, Programador senior en Android nativo. Experiencia en desarrollo de servicios web y manejo de bases relacionales. Experiencia en desarrollo de aplicaciones con sistemas embebidos de software abierto.
-
-Disponibilidad tiempo Miercoles a viernes 6 en adelante, sabado todo el dia, domingo 7 noche en adelante
-
-
-
-
