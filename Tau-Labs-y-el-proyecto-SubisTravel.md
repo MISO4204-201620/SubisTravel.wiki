@@ -42,5 +42,42 @@ Clases: Martes y Sabados
 
 Disponibles: generalmente de 8 pm a 6 am de lunes a viernes
 Sabados despues de 3 pm y Domingos no tengo disponibilidad.
- 
+
+
+**Líder del desarrollo de Activos:** Laura Ariza
+
+Soy ingeniera de Sistemas, he trabajado en varios proyectos como desarrolladora frontend. Me apasiona conocer y trabajar con nuevas tecnologìas. Los lenguajes con los que 
+Con el rol como líder de desarrollo de activos, mis responsabilidades son:
+Velar por la calidad de los activos de la línea 
+Definir los esquemas de pruebas de los activos individuales 
+Utilizar las habilidades y capacidades de los integrantes del grupo en la participación de estas actividades
+
+Clases: Martes y Viernes 
+Disponibilidad: Todos los dìas menos martes y viernes despuès de las 7pm. Sábados y Domingos casi todo el dìa.
+
+
+
+Líder del desarrollo de Productos: Jorge Rubiano
+
+
+Ingeniero de sistemas de la Universidad de Cundinamarca, desarrollador PHP/Node a nivel de Backend, manejo a nivel de FrontEnd CSS/HTML/Javascript.
+
+En el rol de desarrollo de Productos, velaré por la creación de nuevos elementos que aporten al mejoramiento de las aplicaciones que realicemos en nuestro Fábrica.
+
+Disponibilidad de tiempo: Lunes, Miércoles, Jueves después de las 05:00:PM
+
+Sábados después de las 12:00:PM
+Domingos: 01:00:PM
+
+
+
+
+**Líder del proyecto:** Carlos Zubieta
+
+Ingeniero En mecatronica, Programador Senior de videojuegos en 2D y 3D en Unity 3D, Programador senior en Android nativo. Experiencia en desarrollo de servicios web y manejo de bases relacionales. Experiencia en desarrollo de aplicaciones con sistemas embebidos de software abierto.
+
+Disponibilidad tiempo Miercoles a viernes 6 en adelante, sabado todo el dia, domingo 7 noche en adelante
+
+
+
 
