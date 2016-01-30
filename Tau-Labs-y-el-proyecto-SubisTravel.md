@@ -3,7 +3,6 @@
 **Nombre del Grupo:** Tau labs
 
 **Nombre del proyecto:** SubisTravel
-![Servio Pantoja](https://drive.google.com/open?id=0B-33osaQ3uvvTUZBdXlfYkwxQW8)
 
 **Integrantes:**
 
@@ -82,3 +81,7 @@ Disponibilidad de tiempo: Lunes, Miércoles, Jueves después de las 05:00:PM
 
 Sábados después de las 12:00:PM
 Domingos: 01:00:PM
+
+**Metodología de desarrollo:** Scrum
+**Calendario de actividades:** 
+
