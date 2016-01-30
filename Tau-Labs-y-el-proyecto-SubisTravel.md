@@ -3,7 +3,7 @@
 **Nombre del Grupo:** Tau labs
 
 **Nombre del proyecto:** SubisTravel
-
+![Servio Pantoja](https://drive.google.com/open?id=0B-33osaQ3uvvTUZBdXlfYkwxQW8)
 
 **Integrantes:**
 
