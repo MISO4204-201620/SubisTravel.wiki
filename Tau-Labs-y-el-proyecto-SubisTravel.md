@@ -83,5 +83,5 @@ Sábados después de las 12:00:PM
 Domingos: 01:00:PM
 
 **Metodología de desarrollo:** Scrum
-**Calendario de actividades:** 
 
+**Calendario de actividades:** https://docs.google.com/spreadsheets/d/1vcKaBCIj9-YU1T__vAujjdsAac-t9g5K41Tx1rJfdt0/edit?usp=sharing
