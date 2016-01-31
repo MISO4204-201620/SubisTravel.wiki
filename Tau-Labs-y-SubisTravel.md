@@ -48,6 +48,12 @@ Otras: Amazon Web Service, Heroku, JIRA, GIT, SVN.
 
 Con el rol de Lìder de la Arquitectura, mis responsabilidades son:
 
+Definir los esquemas de variabilidad de los activos y velar por el apropiado uso de ellos. 
+
+Apoyar la definiciòn, el diseño y la construcciòn de la arquitectura de la lìnea de producto.
+
+Construcciòn de la arquitectura de la lìnea de calidad que tenga en cuenta no solo los requerimientos funcionales sino los atributos de calidad identificados para la famili de productos.
+
 Disponibilidad de tiempo:
 
 Clases: Martes y Sabados
