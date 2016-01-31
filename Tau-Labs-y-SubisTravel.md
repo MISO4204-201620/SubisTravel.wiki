@@ -79,10 +79,12 @@ Ingeniero de sistemas de la Universidad de Cundinamarca, desarrollador PHP/Node 
 
 En el rol de desarrollo de Productos, velaré por la creación de nuevos elementos que aporten al mejoramiento de las aplicaciones que realicemos en nuestro Fábrica.
 
-Disponibilidad de tiempo: Lunes, Miércoles, Jueves después de las 05:00:PM
+**Disponibilidad de tiempo**
 
-Sábados después de las 12:00:PM
-Domingos: 01:00:PM
+* Lunes después de las 08:00:PM
+* Miércoles y viernes después de las 05:00:PM
+* Sábados después de las 12:00:PM
+* Domingos: 01:00:PM
 
 **Metodología de desarrollo:** Scrum
 
