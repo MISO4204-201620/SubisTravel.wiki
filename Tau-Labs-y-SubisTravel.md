@@ -21,7 +21,7 @@ Disponibilidad tiempo Miercoles a viernes 6 en adelante, sabado todo el dia, dom
 
 Ingeniero de sistemas, Pastuso, especialista en tecnologías JAVA con 3 años de experiencia en la integración de tecnologías y despliegue de aplicaciones, trabajé como analista, modelador y programador, actualmente me desempeño en una empresa de desarrollo como analista programador.
 
-![]()
+![](http://postimg.org/image/lyf8r1xmf/)
 
 Dentro de mis responsabilidades se encuentran: 
 Velar porque el grupo tenga las herramientas y los métodos adecuados para realizar su trabajo 
