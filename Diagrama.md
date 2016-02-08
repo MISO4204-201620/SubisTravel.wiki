@@ -3,3 +3,4 @@ Casos de uso:
 
 Diagrama de clases:
 
+![](http://s2.postimg.org/iyt70zwvt/Use_Case_Diagram.png)
