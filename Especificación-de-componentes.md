@@ -1,3 +1,5 @@
+![](http://s10.postimg.org/8yls28sc9/Componentes_Generales.jpg)
+
 <table>
 	<tr>
 		<th colspan="4">
