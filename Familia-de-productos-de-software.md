@@ -16,7 +16,8 @@ Familia diseñada para proveedor productos y servicios orientados a turismo, est
 * Encontrar fácilmente los puntos más cercanos (hoteles/zonas turísticas, etc) al lugar donde se encuentra el usuario.
 * Dar sugerencias y tip para conocer la ciudad que está visitando.
 
-**Matriz de Subsistemas Vs. Segmento de usuarios**
+
+[**Matriz de Subsistemas Vs. Segmento de usuarios**](http://s28.postimg.org/fohjmsbp9/Familia_de_productos.png)
 
 ![Familia de productos](http://s28.postimg.org/fohjmsbp9/Familia_de_productos.png)
 
