@@ -7,6 +7,7 @@
 
 ![](http://s2.postimg.org/iyt70zwvt/Use_Case_Diagram.png)
 
-**Casos de uso (Kernel y Optional)**
+**[Casos de uso (Kernel y Optional)](http://s12.postimg.org/9pzgdjebx/Use_Case_Diagram_Kernel_Optional.jpg)**
+
 
 ![](http://s12.postimg.org/9pzgdjebx/Use_Case_Diagram_Kernel_Optional.jpg)
