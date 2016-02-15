@@ -11,6 +11,6 @@
 
 ![](http://s12.postimg.org/9pzgdjebx/Use_Case_Diagram_Kernel_Optional.jpg)
 
-**[Diagrama de Despliegue](http://s22.postimg.org/6e4bocnb5/dd_Subis.png)**
+**[Diagrama de Despliegue](http://s24.postimg.org/ul4ii5pz8/dd_Subis.jpg)**
 
-![](http://s22.postimg.org/6e4bocnb5/dd_Subis.png)
+![](http://s24.postimg.org/ul4ii5pz8/dd_Subis.jpg)
