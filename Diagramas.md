@@ -14,3 +14,6 @@
 **[Diagrama de Despliegue](http://s13.postimg.org/hwdckrrmf/dd_Subis.png)**
 
 ![](http://s13.postimg.org/hwdckrrmf/dd_Subis.png)
+
+**[Diagrama de Variabilidad](http://s16.postimg.org/xf1ovq8gl/Diagrama_de_variabilidad.png)**
+![](http://s16.postimg.org/xf1ovq8gl/Diagrama_de_variabilidad.png)
