@@ -36,7 +36,7 @@ Disponibilidad: Lunes y Martes de 10pm a 1am y miércoles a viernes 7pm a 1am, s
 
 Ingeniero de Sistemas, desarrollador Web con amplia experiencia en PHP y .NET, actualmente me desempeño como líder técnico en un proyecto cuyo objetivo es construir un producto de software que apoye la gestión misional de la entidad donde laboro. He trabajado con las siguientes tecnologías:
 
-![](http://s16.postimg.org/rsft6vcc5/image.png)
+![](http://s27.postimg.org/6mlvdekm7/image.jpg)
 
 Ámbito laboral:
 
