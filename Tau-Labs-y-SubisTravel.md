@@ -36,7 +36,7 @@ Disponibilidad: Lunes y Martes de 10pm a 1am y miércoles a viernes 7pm a 1am, s
 
 Ingeniero de Sistemas, desarrollador Web con amplia experiencia en PHP y .NET, actualmente me desempeño como líder técnico en un proyecto cuyo objetivo es construir un producto de software que apoye la gestión misional de la entidad donde laboro. He trabajado con las siguientes tecnologías:
 
-![](http://s27.postimg.org/6mlvdekm7/image.jpg)
+![](http://postimg.org/image/a2e4ltyr5/)
 
 Ámbito laboral:
 
@@ -71,7 +71,7 @@ Sabados despues de 3 pm y Domingos no tengo disponibilidad.
 
 **Líder del desarrollo de Activos:** Laura Ariza
 
-![](http://postimg.org/image/6mlvdekm7/)
+![](http://s27.postimg.org/6mlvdekm7/image.jpg)
 
 Soy ingeniera de Sistemas, he trabajado en varios proyectos como desarrolladora frontend. Me apasiona conocer y trabajar con nuevas tecnologìas. Los lenguajes con los que 
 Con el rol como líder de desarrollo de activos, mis responsabilidades son:
