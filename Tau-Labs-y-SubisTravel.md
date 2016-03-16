@@ -44,6 +44,7 @@ BD: Sql Server, Postgres, Oracle, MySQL
 Lenguajes: PHP(MVC, ZEND Framework), C# .NET(Servicios REST con WCF, Web API, DataSets), Java(EJB, Servlets, JSP, JPA 2).
 Otras: Cloud Windows AZURE, TFS (Plantillas de metodologías Ágiles MSF),GIT, SVN, PeopleSoft ERP, Enterprise Architect(Modelado de vistas de Arquitectura). 
 
+
 Ámbito Académico:
 
 BD: Postgres, MySQL, DynamoDB(Amazon), 
@@ -70,6 +71,8 @@ Sabados despues de 3 pm y Domingos no tengo disponibilidad.
 
 **Líder del desarrollo de Activos:** Laura Ariza
 
+![](http://postimg.org/image/6mlvdekm7/)
+
 Soy ingeniera de Sistemas, he trabajado en varios proyectos como desarrolladora frontend. Me apasiona conocer y trabajar con nuevas tecnologìas. Los lenguajes con los que 
 Con el rol como líder de desarrollo de activos, mis responsabilidades son:
 Velar por la calidad de los activos de la línea 
@@ -78,7 +81,6 @@ Utilizar las habilidades y capacidades de los integrantes del grupo en la partic
 
 Clases: Martes y Viernes 
 Disponibilidad: Todos los dìas menos martes y viernes despuès de las 7pm. Sábados y Domingos casi todo el dìa.
-
 
 
 
