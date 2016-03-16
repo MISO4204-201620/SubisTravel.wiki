@@ -36,7 +36,7 @@ Disponibilidad: Lunes y Martes de 10pm a 1am y miércoles a viernes 7pm a 1am, s
 
 Ingeniero de Sistemas, desarrollador Web con amplia experiencia en PHP y .NET, actualmente me desempeño como líder técnico en un proyecto cuyo objetivo es construir un producto de software que apoye la gestión misional de la entidad donde laboro. He trabajado con las siguientes tecnologías:
 
-![](http://postimg.org/image/a2e4ltyr5/)
+![](http://s16.postimg.org/rsft6vcc5/image.png)
 
 Ámbito laboral:
 
@@ -82,21 +82,6 @@ Utilizar las habilidades y capacidades de los integrantes del grupo en la partic
 Clases: Martes y Viernes 
 Disponibilidad: Todos los dìas menos martes y viernes despuès de las 7pm. Sábados y Domingos casi todo el dìa.
 
-
-
-**Líder del desarrollo de Productos:** Jorge Rubiano
-
-
-Ingeniero de sistemas de la Universidad de Cundinamarca, desarrollador PHP/Node a nivel de Backend, manejo a nivel de FrontEnd CSS/HTML/Javascript.
-
-En el rol de desarrollo de Productos, velaré por la creación de nuevos elementos que aporten al mejoramiento de las aplicaciones que realicemos en nuestro Fábrica.
-
-**Disponibilidad de tiempo**
-
-* Lunes después de las 08:00:PM
-* Miércoles y viernes después de las 05:00:PM
-* Sábados después de las 12:00:PM
-* Domingos: 01:00:PM
 
 **Metodología de desarrollo:** Scrum
 
