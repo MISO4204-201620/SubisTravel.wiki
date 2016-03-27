@@ -5,7 +5,7 @@
 
 **Diagrama de clases V2:**
 
-![](http://postimg.org/image/qmlvecgb3/full/)
+![](http://s11.postimg.org/y2l50540j/Class_Diagram_1.png)
 
 **Casos de uso:**
 
