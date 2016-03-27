@@ -4,6 +4,7 @@
 ![](http://s7.postimg.org/i6k2cvniz/Class_Diagram.png)
 
 **Diagrama de clases V2:**
+<a href="http://example.com/" target="_blank">example</a>
 [Ver zoom](https://drive.google.com/file/d/0B4M1F0BlTNPpYWh0ZDkzX3RGMmM/view?usp=sharing "title" target="_blank")
 ![](http://s11.postimg.org/y2l50540j/Class_Diagram_1.png)
 
