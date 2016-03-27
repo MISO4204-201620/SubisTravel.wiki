@@ -16,7 +16,7 @@
 
 ![](http://i.imgur.com/KS408bn.png)
 
-<b>Responsabilidades:</b>
+**Responsabilidades:**
 Conducir el grupo y se asegura de que todos los integrantes reportan sus datos de actividades en el sitio web y terminan su trabajo como se planeó. Dar soporte y guía al grupo en la tareas de planeación y seguimiento del proyecto. Asegurar que todos tienen una visión clara de los objetivos del proyecto y de la importancia de la partición de cada uno en las distintas actividades. 
 <ul>
 <li>Construir y mantener un equipo efectivo (eficiente y feliz) </li> 
