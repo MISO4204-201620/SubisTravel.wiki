@@ -1,6 +1,6 @@
 **Diagrama de clases V2:**
-<a href="https://drive.google.com/file/d/0B4M1F0BlTNPpYWh0ZDkzX3RGMmM/view?usp=sharing" target="_blank">Ver zoom</a>
-![](http://s11.postimg.org/y2l50540j/Class_Diagram_1.png)
+<a href="http://i.imgur.com/hgT2j89.png" target="_blank">Ver zoom</a>
+![](http://i.imgur.com/hgT2j89.png)
 
 **Diagrama de clases(Obsoleto):**
 
