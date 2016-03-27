@@ -7,9 +7,8 @@
 **Nombre del proyecto:** SubisTravel
 
 **Integrantes:**
-<ul>
 
-<li>**Líder del proyecto:** Carlos Zubieta</li>
+**Líder del proyecto:** Carlos Zubieta
 
 <b>Perfil:</b>
 <p>Ingeniero En mecatronica, Programador Senior de videojuegos en 2D y 3D en Unity 3D, Programador senior en Android nativo. Experiencia en desarrollo de servicios web y manejo de bases relacionales. Experiencia en desarrollo de aplicaciones con sistemas embebidos de software abierto.</p>
@@ -18,13 +17,13 @@
 
 **Responsabilidades:**
 Conducir el grupo y se asegura de que todos los integrantes reportan sus datos de actividades en el sitio web y terminan su trabajo como se planeó. Dar soporte y guía al grupo en la tareas de planeación y seguimiento del proyecto. Asegurar que todos tienen una visión clara de los objetivos del proyecto y de la importancia de la partición de cada uno en las distintas actividades. 
-<ul>
-<li>Construir y mantener un equipo efectivo (eficiente y feliz) </li> 
-<li>Motivar los miembros del equipo para que trabajen de manera entusiasta y dedicada en el proyecto </li> 
-<li>Resolver los conflictos del grupo </li> 
-<li>Mantener informado al instructor sobre el progreso en el proyecto </li> 
-<li>Ser un facilitador efectivo en las reuniones de grupo del proyecto</li> 
-</ul>
+
+* Construir y mantener un equipo efectivo (eficiente y feliz)
+* Motivar los miembros del equipo para que trabajen de manera entusiasta y dedicada en el proyecto
+* Resolver los conflictos del grupo
+* Mantener informado al instructor sobre el progreso en el proyecto 
+* Ser un facilitador efectivo en las reuniones de grupo del proyecto
+
 Disponibilidad tiempo Miercoles a viernes 6 en adelante, sabado todo el dia, domingo 7 noche en adelante
 
 
