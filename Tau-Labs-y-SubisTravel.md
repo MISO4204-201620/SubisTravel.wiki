@@ -11,9 +11,18 @@
 
 <li>**Líder del proyecto:** Carlos Zubieta</li>
 
+<b>Perfil:</b>
 <p>Ingeniero En mecatronica, Programador Senior de videojuegos en 2D y 3D en Unity 3D, Programador senior en Android nativo. Experiencia en desarrollo de servicios web y manejo de bases relacionales. Experiencia en desarrollo de aplicaciones con sistemas embebidos de software abierto.</p>
 
 ![](http://i.imgur.com/KS408bn.png)
+
+<b>Responsabilidades:</b>
+Conducir el grupo y se asegura de que todos los integrantes reportan sus datos de actividades en el sitio web y terminan su trabajo como se planeó. Dar soporte y guía al grupo en la tareas de planeación y seguimiento del proyecto. Asegurar que todos tienen una visión clara de los objetivos del proyecto y de la importancia de la partición de cada uno en las distintas actividades. 
+1.	Construir y mantener un equipo efectivo (eficiente y feliz) 
+2.	Motivar los miembros del equipo para que trabajen de manera entusiasta y dedicada en el proyecto 
+3.	Resolver los conflictos del grupo 
+4.	Mantener informado al instructor sobre el progreso en el proyecto 
+5.	Ser un facilitador efectivo en las reuniones de grupo del proyecto 
 
 Disponibilidad tiempo Miercoles a viernes 6 en adelante, sabado todo el dia, domingo 7 noche en adelante
 
