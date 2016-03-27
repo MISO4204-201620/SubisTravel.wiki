@@ -7,10 +7,13 @@
 **Nombre del proyecto:** SubisTravel
 
 **Integrantes:**
+<ul>
 
-**Líder del proyecto:** Carlos Zubieta
+<li>**Líder del proyecto:** Carlos Zubieta</li>
 
-Ingeniero En mecatronica, Programador Senior de videojuegos en 2D y 3D en Unity 3D, Programador senior en Android nativo. Experiencia en desarrollo de servicios web y manejo de bases relacionales. Experiencia en desarrollo de aplicaciones con sistemas embebidos de software abierto.
+<p>Ingeniero En mecatronica, Programador Senior de videojuegos en 2D y 3D en Unity 3D, Programador senior en Android nativo. Experiencia en desarrollo de servicios web y manejo de bases relacionales. Experiencia en desarrollo de aplicaciones con sistemas embebidos de software abierto.</p>
+
+![](http://i.imgur.com/KS408bn.png)
 
 Disponibilidad tiempo Miercoles a viernes 6 en adelante, sabado todo el dia, domingo 7 noche en adelante
 
