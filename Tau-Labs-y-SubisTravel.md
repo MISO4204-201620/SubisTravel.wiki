@@ -96,6 +96,7 @@ Clases: Martes y Viernes
 Disponibilidad: Todos los dìas menos martes y viernes despuès de las 7pm. Sábados y Domingos casi todo el dìa.
 
 
+</ul>
 **Metodología de desarrollo:** Scrum
 
 **Calendario de actividades:** https://docs.google.com/spreadsheets/d/1vcKaBCIj9-YU1T__vAujjdsAac-t9g5K41Tx1rJfdt0/edit?usp=sharing
