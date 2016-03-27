@@ -2,8 +2,8 @@
 <a href="http://i.imgur.com/hgT2j89.png" target="_blank">Ver zoom</a>
 ![](http://i.imgur.com/hgT2j89.png)
 
-**Diagrama de clases(Obsoleto):**
-
+**Diagrama de clases V1:**
+<a href="http://s7.postimg.org/i6k2cvniz/Class_Diagram.png" target="_blank">Ver zoom</a>
 ![](http://s7.postimg.org/i6k2cvniz/Class_Diagram.png)
 
 
