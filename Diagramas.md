@@ -3,6 +3,10 @@
 
 ![](http://s7.postimg.org/i6k2cvniz/Class_Diagram.png)
 
+**Diagrama de clases V2:**
+
+![](http://postimg.org/image/qmlvecgb3/full/)
+
 **Casos de uso:**
 
 ![](http://s2.postimg.org/iyt70zwvt/Use_Case_Diagram.png)
