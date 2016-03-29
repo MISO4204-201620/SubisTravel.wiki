@@ -1,6 +1,10 @@
-<!--![](http://s10.postimg.org/8yls28sc9/Componentes_Generales.jpg)-->
+<!--![](http://s10.postimg.org/8yls28sc9/Componentes_Generales.jpg)
 <a href="http://i.imgur.com/PaPIUlU.png" target="_blank">Ver zoom</a>
-![](http://i.imgur.com/PaPIUlU.png)
+![](http://i.imgur.com/PaPIUlU.png)-->
+
+<a href="http://i.imgur.com/SJ39yzR.png" target="_blank">Ver zoom</a>
+![](http://i.imgur.com/SJ39yzR.png)
+
 <table>
 	<tr>
 		<th colspan="4">
