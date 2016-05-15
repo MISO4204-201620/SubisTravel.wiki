@@ -30,6 +30,12 @@
 <a href="http://s13.postimg.org/hwdckrrmf/dd_Subis.png" target="_blank">Ver zoom</a>
 ![](http://s13.postimg.org/hwdckrrmf/dd_Subis.png)
 
+<!--
 **Diagrama de Variabilidad:**
 <a href="http://s16.postimg.org/xf1ovq8gl/Diagrama_de_variabilidad.png" target="_blank">Ver zoom</a>
 ![](http://s16.postimg.org/xf1ovq8gl/Diagrama_de_variabilidad.png)
+
+-->
+**Diagrama de Variabilidad:**
+<a href="http://i.imgur.com/GHX5H2O.png" target="_blank">Ver zoom</a>
+![](http://i.imgur.com/GHX5H2O.png)
