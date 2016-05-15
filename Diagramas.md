@@ -37,5 +37,5 @@
 
 -->
 **Diagrama de Variabilidad:**
-<a href="http://i.imgur.com/GHX5H2O.png" target="_blank">Ver zoom</a>
-![](http://i.imgur.com/GHX5H2O.png)
+<a href="http://i.imgur.com/5cccLQZ.png" target="_blank">Ver zoom</a>
+![](http://i.imgur.com/5cccLQZ.png)
